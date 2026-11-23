@@ -13,8 +13,8 @@ lib/
 ## Run
 ```bash
 flutter pub get
-flutter run                                              # Android emulator → http://10.0.2.2:4000/api/v1
-flutter run --dart-define=API_URL=http://192.168.0.10:4000/api/v1   # real phone on the same Wi-Fi
+flutter run                                              # uses the production API on Railway by default
+flutter run --dart-define=API_URL=http://10.0.2.2:4000/api/v1      # local backend (Android emulator)
 flutter build apk --release --dart-define=API_URL=https://api.example.com/api/v1
 ```
 
